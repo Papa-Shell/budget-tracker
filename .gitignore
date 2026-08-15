@@ -1,0 +1,6 @@
+budget_data.json
+budget_status.md
+.stfolder/
+.stversions/
+__pycache__/
+*.pyc
